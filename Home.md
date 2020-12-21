@@ -47,7 +47,6 @@ also , the game has an timer for the end of the game , if the time up then the g
 
 ## how to play
 at first you need to run the game , you have to option to run the game , you can use the jar file to run it , or run it by the basic way which is going to Ex2.java file and run it.\
-![firstPic](https://user-images.githubusercontent.com/73795045/102718525-43fae600-42f1-11eb-95d8-e288c82c1c3e.png)
 ![Untitled](https://user-images.githubusercontent.com/73795045/102824355-56eee280-43e5-11eb-8774-d8bbb109ea01.png)
 
 

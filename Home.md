@@ -51,6 +51,8 @@ at first you need to run the game , you have to option to run the game , you can
 
 when the game start run, you will got a new game frame for the game , which has a bar to run the game , this bar give you those options:
 - File: this menu for basic operation , which it has:
+![Untitled1](https://user-images.githubusercontent.com/73795045/102824181-024b6780-43e5-11eb-8085-d9350476f5f2.png)
+
 	1. Load game - menu item to choose which scenario to play with\
 	![Untitled](https://user-images.githubusercontent.com/73795045/102718706-2e39f080-42f2-11eb-85ce-e0b61cc537e9.png)
 
